@@ -1,0 +1,289 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Montserrat", sans-serif;
+}
+
+:root {
+    --primary: #5C76E4;
+    --secondary: #5873DE;
+    --text-color: #68686D;
+    --secondary-text: #B1B1B3;
+}
+
+body {
+    background: linear-gradient(to bottom, var(--primary), var(--secondary));
+}
+
+#wrapper {
+    width: 100vw;
+    height: 100dvh;
+    overflow: hidden;
+    padding: 10rem;
+}
+
+#main {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+#task-area-wrap,
+#task-schedule {
+    background-color: #fff;
+    height: 100%;
+    border-radius: 5rem;
+}
+
+
+/* Main *//* Main *//* Main *//* Main */
+
+/* Task Area *//* Task Area *//* Task Area */
+
+/* Info */
+
+#task-area-wrap {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-direction: column;
+    padding: 5rem;
+}
+
+#task-area-info-wrap {
+    display: grid;
+}
+
+#task-area-info {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.info-child {
+    font-weight: 600;
+}
+
+.info-calendar {
+    font-size: 4rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+}
+
+.info-task-count {
+    color: var(--primary);
+    font-size: 3rem;
+}
+
+/* Info */
+
+/* List */
+
+#task-area-list {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+    padding-right: 1rem;
+}
+
+#task-area-list::-webkit-scrollbar-track {
+    background-color: transparent;
+}
+
+#task-area-list::-webkit-scrollbar {
+    width: 1.2rem;
+    background-color: transparent;
+}
+
+#task-area-list::-webkit-scrollbar-thumb {
+    border-radius: 0.6rem;
+    background-color: var(--primary);
+}
+
+.task {
+    width: 100%;
+    height: 8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-box {
+    width: 6rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 2px solid #d1d5db;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.25s ease, border-color 0.25s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.task-box-icon {
+    width: 3rem;
+    aspect-ratio: 1;
+}
+
+.task-box-icon path {
+    stroke: #fff;
+    fill: none;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 20;
+    stroke-dashoffset: 20;
+    transition: stroke-dashoffset 0.3s ease-out;
+}
+
+.task-content {
+    width: 100%;
+    height: 6rem;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 3rem;
+}
+
+.task-name {
+    font-size: 3rem;
+    color: var(--text-color);
+    transition: color 0.3s;
+}
+
+.task-time {
+    font-size: 2rem;
+    color: var(--secondary-text);
+}
+
+.task-line {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background-color: var(--secondary-text);
+    transition: all 0.3s;
+}
+
+/* Checked */
+
+.task-checkbox:checked ~ label .task-box {
+    background: var(--primary);
+    border-color: var(--primary);
+    transform: scale(0.95);
+}
+
+.task-checkbox:checked ~ label .task-box-icon path {
+    stroke-dashoffset: 0;
+}
+
+.task-checkbox:checked ~ .task-content .task-name {
+    color: var(--secondary-text);
+}
+
+.task-checkbox:checked ~ .task-content .task-line {
+    bottom: 50%;
+    transform: translateY(50%);
+}
+
+/* Task Area *//* Task Area *//* Task Area */
+
+/* Task Schedule *//* Task Schedule *//* Task Schedule */
+
+#task-schedule {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 4rem;
+}
+
+.schedule-title {
+    font-size: 3rem;
+    font-weight: 600;
+    color: var(--text-color);
+    text-align: center;
+}
+
+.schedule-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.schedule-input-group label {
+    font-size: 2rem;
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+.schedule-input-group input {
+    width: 100%;
+    height: 5rem;
+    border: 2px solid var(--secondary-text);
+    border-radius: 1rem;
+    padding: 0 1.5rem;
+    font-size: 2rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+#schedule-task-time {
+    cursor: pointer;
+}
+
+.schedule-input-group input:focus {
+    border-color: var(--primary);
+}
+
+.schedule-btn-wrap {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.schedule-btn {
+    flex: 1;
+    height: 5rem;
+    border-radius: 1rem;
+    font-size: 2rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.schedule-btn:active {
+    transform: scale(0.95);
+}
+
+#clear-btn {
+    background-color: #ef4444;
+    color: white;
+}
+
+#add-btn {
+    background-color: var(--primary);
+    color: white;
+}
+
+@media (hover: hover) {
+    #clear-btn:hover {
+        background-color: #dc2626;
+    }
+
+    #add-btn:hover {
+        background-color: #4a61e2;
+    }
+}

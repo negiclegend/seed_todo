@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ToDo SEED</title>
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="CSS/style.css">
+        <link rel="stylesheet" href="CSS/landscape.css">
+        <link rel="stylesheet" href="CSS/portrait.css">
+
+        <!-- Embeded -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    </head>
+
+    <body>
+        <div id="wrapper">
+            <main id="main">
+                <input type="checkbox" id="add-task" hidden>
+                <section id="task-area-wrap">
+                    <div id="task-area-info-wrap">
+                        <div id="task-area-info">
+                            <p class="info-calendar info-child">Wednesday, 22 Nov</p>
+                            <p class="info-task-count info-child">3 tasks</p>
+                        </div>
+                        <label for="add-task" id="task-area-circle">
+                            <i class="fa-solid fa-plus"></i>
+                        </label>
+                    </div>
+                    <div id="task-area-list">
+                        <div class="task">
+                            <input type="checkbox" class="task-checkbox" id="task-1" hidden>
+                            <label for="task-1">
+                                <div class="task-box">
+                                    <svg viewBox="0 0 24 24" class="task-box-icon">
+                                        <path d="M5 13 L9 17 L19 7"></path>
+                                    </svg>
+                                </div>
+                            </label>
+                            <div class="task-content">
+                                <p class="task-name">Do Groceries</p>
+                                <p class="task-time">11AM</p>
+                                <span class="task-line"></span>
+                            </div>
+                        </div>
+                        <div class="task">
+                            <input type="checkbox" class="task-checkbox" id="task-2" hidden>
+                            <label for="task-2">
+                                <div class="task-box">
+                                    <svg viewBox="0 0 24 24" class="task-box-icon">
+                                        <path d="M5 13 L9 17 L19 7"></path>
+                                    </svg>
+                                </div>
+                            </label>
+                            <div class="task-content">
+                                <p class="task-name">Cook Bistek</p>
+                                <p class="task-time">1PM</p>
+                                <span class="task-line"></span>
+                            </div>
+                        </div>
+                        <div class="task">
+                            <input type="checkbox" class="task-checkbox" id="task-3" hidden>
+                            <label for="task-3">
+                                <div class="task-box">
+                                    <svg viewBox="0 0 24 24" class="task-box-icon">
+                                        <path d="M5 13 L9 17 L19 7"></path>
+                                    </svg>
+                                </div>
+                            </label>
+                            <div class="task-content">
+                                <p class="task-name">Do Laundry</p>
+                                <p class="task-time">4PM</p>
+                                <span class="task-line"></span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section id="task-schedule">
+                    <h2 class="schedule-title">New Task</h2>
+
+                    <div class="schedule-input-group">
+                        <label for="schedule-task-name">Task Name</label>
+                        <input id="schedule-task-name" type="text" placeholder="Add your new task">
+                    </div>
+
+                    <div class="schedule-input-group">
+                        <label for="schedule-task-time">Time</label>
+                        <input id="schedule-task-time" type="time">
+                    </div>
+
+                    <div class="schedule-btn-wrap">
+                        <button class="schedule-btn danger" id="clear-btn">Clear</button>
+                        <button class="schedule-btn primary" id="add-btn">Add Task</button>
+                    </div>
+                    <label for="add-task" id="return-wrap">Return</label>
+                </section>
+            </main>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,37 @@
+@media(orientation: landscape) {
+    html {
+        font-size: 1vh;
+    }
+
+    #task-area-wrap {
+        width: 60%;
+    }
+
+    #task-schedule {
+        width: 35%;
+    }
+
+    #task-area-info-wrap {
+        place-items: center;
+    }
+
+    #task-area-info {
+        justify-content: center;
+    }
+
+    .info-child {
+        text-align: center;
+    }
+
+    #task-area-circle {
+        display: none;
+    }
+
+    #task-area-list {
+        margin-top: 3vh;
+    }
+
+    #return-wrap {
+        display: none;
+    }
+}
